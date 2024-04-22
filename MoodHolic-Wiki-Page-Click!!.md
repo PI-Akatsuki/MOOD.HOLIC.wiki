@@ -1,4 +1,20 @@
-![001](https://github.com/Bodrami/Practice_Template/assets/149561287/c8f36c21-0cdc-406c-a842-00768ee2980c)
+
+<div align="center">
+  
+![스크린샷_2024-04-03_오후_ ovebg-preview (1)_animation](https://github.com/ThisDotE/InnerJoinUs/assets/149561287/839d399a-f74a-4d12-80c8-040cbfcc049d)
+
+</div>
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=22&pause=1000&color=F7C621&vCenter=true&multiline=true&random=false&width=438&height=52&lines=Welcome+We+are+Team+PI)](https://git.io/typing-svg)
+</div>
+
+<div align="center">
+  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=40&pause=1000&color=085EF7&vCenter=true&random=false&width=438&height=70&lines=Mood+Holic!!)](https://git.io/typing-svg)
+</div>
+
+</br></br></br>
 
 <h1 align="center">🌈 Introduce Our Team</h1>
 
@@ -43,54 +59,5 @@
 - **일기 작성**: 사용자는 하루마다의 감정을 정리하면서 겪었던 어려움이나 배운 점 및 성장한 경험 등을 자유롭게 정리할 수 있습니다.
 - **GPT를 통한 결과 도출**: GPT 프롬프트를 통해 일기를 전달하여 회원의 기분 점수, 추천 컨텐츠(음식,음악,영화)를 전달받아 회원에게 해당 결과를 출력합니다.
 - **통계 분석**: 저장된 데이터들을 기반으로 한 회원에 대한 기분, 음식, 음악, 영화 취향 분석 등을 통계로 시각화 할 수 있습니다. (ex. 그래프)
-</br>
-
-# 🌅 추진 계획
-
-### 🗓️ Table: 추진체계
-
-| 구분 | 조직 | 주요 역할 |
-| --- | --- | --- |
-| 주관 | team 3.141592(PI) | 웹 페이지 구축 및 배포 |
-| 지원기관 | 한화시스템x엔코아 | 장비 지원 및 퀄리티 점검 |
-
-- 추진 일정: 2024-04-01 ~ 2024-04-17
-
-- 작업 수행공간: 서울 동작구 보라매로 87 SFC빌딩 3F 1강의실, 원격 소통(Discord 및 slack)
-
-<br/>
-
-# 🌅 안배운 기술 목록
-* Google Cloud - 클라우드에 이미지를 업로드하여 이미지 url만 관리할 수 있도록 함
-* V-Calendar - 달력 API로 메인 화면 (다이어리 달력)기능 구현
-* vue-chart - 통계, 수치를 표로 출력하기 위한 API
-* react native - 페이스북에서 만든 오픈소스 모바일 애플리케이션 프레임워크로 구현한 웹을 앱으로 구현
 
 </br>
-
-# 🌅 Mood Holic Story Board 
-
-<details>
-<summary><h2>Story Board</h2></summary>
-<div markdown="1">
-	
-![InnerJoinUs_스토리-보드_wire-frame__기능구현된-것만_복사본](https://github.com/beyond-sw-camp/be04-4th-PI-MoodHolic/assets/149561287/dcfd0ba0-5c5d-4ca6-9b35-903cc45636d7)
-
-</div>
-</details>
-</br>
-
-# 🌅 추후 고도화 기능
-
-* 프론트 재정리: 웹사이트의 프론트엔드를 체계적으로 재정비하여 사용자 경험을 향상시키고 디자인을 현대적으로 업데이트
-* 웹과 네이티브 앱 분리: 현재 웹사이트를 네이티브 앱과 별도로 개발하여 각 플랫폼에 최적화된 성능과 사용자 경험을 제공
-* 아이콘 도감: 사용자 다이어리 작성 시 랜덤으로 아이콘(or 캐릭터)이 확률적으로 생성
-* 뱃지 등록: 사용자가 모은 아이콘 도감 중에서 사용자 프로필에 있는 뱃지를 등록할 수 있음
-* TODO 리스트: 사용자가 작업 항목들을 관리할 수 있는 TODO 리스트를 구현
-* 마이페이지/내정보 수정: 사용자가 자신의 개인 정보를 쉽게 업데이트하고 관리할 수 있는 기능을 개선하고 사용자 인터페이스를 간소화
-* 다이어리 템플릿 체험 및 미리보기: 사용자 회원가입 전 웹/앱에 대한 이해를 돕기 위해 사용된 다이어리 예시나 체험하기 기능
-
-</br>
-
-***
-> 
